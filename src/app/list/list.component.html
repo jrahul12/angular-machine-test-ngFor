@@ -1,0 +1,97 @@
+
+<h1>THIS IS A LIST</h1>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6">
+            <ul class="list-group" *ngFor="let li of langs">
+                <li class="list-group-item">I want to master in {{li}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group" *ngFor="let li of items">
+                <li class="list-group-item"> {{li}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 ">
+            <ul class="list-group " *ngFor="let li of hobbies">
+                <li class="list-group-item "> {{li}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group" *ngFor="let li of languages">
+                <li class="list-group-item"><strong> {{li}}</strong></li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of fruits">
+                <li class="list-group-item "> i eat {{li}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of frameworks">
+                <li class="list-group-item "> {{li.name}} {{li.url}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of tasks">
+                <li class="list-group-item "> {{li}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of movies">
+                <li class="list-group-item "> {{li.title}} {{li.rating}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of employees">
+                <li class="list-group-item "> {{li.name}} role:{{li.role}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of colors">
+                <li class="list-group-item "> {{li}}</li>
+            </ul>
+        </div>
+         <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of employees2">
+                <li class="list-group-item "> {{li.name}} dept:{{li.dept}} email:{{li.email}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of products">
+                <li class="list-group-item "> {{li.title}} price:{{li.price}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of books">
+                <li class="list-group-item "> {{li.title}} author:{{li.author}} genre:{{li.genre}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of earnings">
+                <li class="list-group-item "> {{li.month}} amount:{{li.amount}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of tasks2">
+                <li class="list-group-item "> {{li.title}} status:{{li.status}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of courses">
+                <li class="list-group-item "> {{li.name}} duration:-{{li.duration}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of contacts">
+                <li class="list-group-item "> {{li.name}} phone no:-{{li.phone}}</li>
+            </ul>
+        </div>
+        <div class="col-md-6 mb-3">
+            <ul class="list-group " *ngFor="let li of marks">
+                <li class="list-group-item "> {{li.name}} marks:-{{li.marks}}</li>
+            </ul>
+        </div>
+    </div>
+</div>
