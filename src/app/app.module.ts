@@ -11,6 +11,8 @@ import { ListComponent } from './list/list.component';
 import { TableComponent } from './table/table.component';
 import { CardComponent } from './card/card.component';
 import { ProductComponent } from './product/product.component';
+import { TemplateFormComponent } from './template-form/template-form.component';
+import { FormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
@@ -18,7 +20,8 @@ import { ProductComponent } from './product/product.component';
     ListComponent,
     TableComponent,
     CardComponent,
-    ProductComponent
+    ProductComponent,
+    TemplateFormComponent
   ],
   imports: [
     BrowserModule,
@@ -26,7 +29,8 @@ import { ProductComponent } from './product/product.component';
     MatButtonModule,
     MatCardModule,
     MatDividerModule,
-    MatIconModule
+    MatIconModule,
+    FormsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

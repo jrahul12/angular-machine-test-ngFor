@@ -1,0 +1,85 @@
+<div class="container mt-5">
+    <div class="rw">
+        <div class="col-md-6 offset-3">
+            <div class="card">
+                <div class="card-body">
+                    <form #templateForm="ngForm">
+                        <div class="form-group">
+                            <label for="userName">userName</label>
+                            <input required type="text" placeholder="Enter userName...." pattern="^[a-zA-Z]{6,12}$"
+                                minlength="6" maxlength="12" ngModel name="userName" #userName="ngModel"
+                                class="form-control">
+                            <strong class="text-danger" *ngIf="userName.touched&&userName.hasError('required')">userName
+                                is a required feild</strong>
+                            <strong class="text-danger" *ngIf="userName.dirty&&userName.hasError('pattern')">userName
+                                must have alphabets
+                                only </strong>
+                            <strong class="text-danger" *ngIf="userName.dirty&&userName.hasError('minlength')">minimum
+                                length is 6 and maxlength is 12</strong>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">email</label>
+                            <input required type="text" placeholder="enter Email..."
+                                pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z.-]+\.[a-zA-Z]{2,}$" ngModel name="email"
+                                #email="ngModel" class="form-control">
+                            <strong class="text-danger" *ngIf="email.touched&&email.hasError('required')">email
+                                is a required feild</strong>
+                            <strong class="text-danger" *ngIf="email.dirty&&email.hasError('pattern')">email must have
+                                (Abc@email.com)
+                            </strong>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">password</label>
+                            <input required type="text" placeholder="enter Password...."
+                                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$" ngModel
+                                name="password" #password="ngModel" class="form-control">
+                            <strong class="text-danger" *ngIf="password.touched&&password.hasError('required')">password
+                                is a required feild</strong>
+                            <strong class="text-danger" *ngIf="password.dirty&&password.hasError('pattern')">password
+                                must have (Abc@1234) 1
+                                UpperCase and lowercase special character and number
+                            </strong>
+                        </div>
+                        <div class="form-group">
+                            <label for="">secrete question</label>
+                            <select name="select" required id="select" ngModel #select="ngModel" class="form-control">
+                                <option value="">Select Question...</option>
+                                <option value="froot"> favourite food</option>
+                                <option value="animal">favourite animal</option>
+                            </select>
+                            <strong class="text-danger" *ngIf="select.touched&&select.hasError('required')"> secrete
+                                question is required feild</strong>
+                        </div>
+                        <div class="form-group">
+                            <label for="">secret question answer</label>
+                            <input type="text" required placeholder="Fill The Answer...." ngModel name="answer"
+                                #answer="ngModel" class="form-control">
+                            <strong class="text-danger" *ngIf="answer.touched&&answer.hasError('required')"> answer
+                                is required feild</strong>
+                        </div>
+                        <div class="form-group">
+                            <input type="radio" ngModel required name="gender" #gender="ngModel" value="male">
+                            <label for="">male</label>
+                            <input type="radio" ngModel required name="gender" #gender="ngModel" value="female">
+                            <label for="">female</label>
+                            <strong class="text-danger" *ngIf="gender.touched&&gender.hasError('required')">gender can
+                                be
+                                required feild</strong>
+
+                        </div>
+                        <div class="form-group">
+                            <input type="checkbox" ngModel required name="terms" #terms="ngModel">
+                            <label for="">accept terms and conditions</label>
+                            <strong class="text-danger" *ngIf="terms.touched&&terms.hasError('required')">terms can be
+                                required feild</strong>
+                        </div>
+                        <div class="form-group">
+                            <button class="btn btn-sm btn-block btn-primary" [disabled]="templateForm.invalid">Add
+                                Details</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
